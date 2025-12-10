@@ -28,7 +28,7 @@ export function DatePicker({ className }: HTMLAttributes<HTMLDivElement>) {
         >
           <CalendarIcon className="mr-2 size-4" />
           <span className="truncate">
-            {date ? format(date, "PPP") : <span>Pick a date</span>}
+            {date ? format(date, "PPP") : "Pick a date"}
           </span>
         </Button>
       </PopoverTrigger>
